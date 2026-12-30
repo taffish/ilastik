@@ -8,6 +8,10 @@ Build image-analysis projects in ilastik and apply compatible saved projects to 
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Graphical Interface](#graphical-interface) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+**ilastik 1.4.2** provides `ilastik` for headless runs and `ilastik-gui` for a browser desktop. Give the program name after the launcher. This CPU release targets Linux amd64. Carving requires the GUI. The `ilastik-models` helper supports local imports and authorized downloads. Downloads require network access.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
