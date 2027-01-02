@@ -8,7 +8,7 @@ ilastik is developed by the [ilastik project](https://www.ilastik.org). [TAFFISH
 
 **TAFFISH Tool** · `ilastik` · `1.4.2-r2`
 
-📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/ilastik/1.4.2-r2/).\
+📖 **Usage guide** — See how to install and use this version on [TAFFISH Hub](https://taffish.github.io/en/apps/ilastik/1.4.2-r2/).\
 📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/ilastik) and [GHCR](https://github.com/taffish/ilastik/pkgs/container/ilastik).
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Graphical Interface](#graphical-interface) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
